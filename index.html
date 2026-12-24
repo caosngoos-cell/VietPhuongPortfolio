@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Việt Phượng Portfolio</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Việt Phượng Portfolio">
+<meta property="og:description" content="Multimedia Designer">
+<meta name="description" content="Portfolio của Việt Phượng, Multimedia Designer: sự kiện, banner, video AI, video motion, branding, minh họa và game AI.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f1f1ee">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23000'/%3E%3Cpath d='M9 10l5 12h3l5-12' fill='none' stroke='%23f1f1ee' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css?v=5a7bbaad">
+</head>
+<body>
+<a class="nhay" href="#san-pham">Tới phần sản phẩm</a>
+<main id="dau-trang">
+  <header class="bia"></header>
+  <nav class="loc" aria-label="Các dự án"></nav>
+  <div id="san-pham"></div>
+</main>
+<footer class="cuoi"><p>Toàn bộ nội dung thuộc sở hữu cá nhân, bao gồm các sản phẩm thực hiện tại VNG. <br>Vui lòng không sao chép hoặc thương mại dưới mọi hình thức.</p><a href="#dau-trang">Về đầu trang ↑</a></footer>
+
+<dialog id="doc" aria-labelledby="doc-ten">
+  <h2 class="an" id="doc-ten"></h2>
+  <div class="doc-thanh"><button type="button" data-lam="dong">Đóng</button></div>
+  <div class="doc-cot"></div>
+</dialog>
+
+<dialog id="xem" aria-label="Xem lớn">
+  <img alt="">
+  <video controls playsinline hidden></video>
+  <p class="xem-chu" hidden></p>
+  <div class="xem-thanh">
+    <span id="xem-so" class="an" aria-live="polite"></span>
+    <button type="button" data-lam="x-truoc" aria-label="Ảnh trước"><svg class="mt" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+    <button type="button" data-lam="x-sau" aria-label="Ảnh sau"><svg class="mt" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+    <button type="button" data-lam="x-dong">Đóng</button>
+  </div>
+</dialog>
+
+<script src="noi-dung.js?v=5a7bbaad"></script>
+<script src="app.js?v=5a7bbaad"></script>
+</body>
+</html>
